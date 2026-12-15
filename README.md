@@ -207,4 +207,4 @@ its 960×540). Logs stay in the ignored `out/logs/`: they contain addresses.
 
 ## License
 
-GPL-2.0-or-later, as the runtime.
+GPL-3.0-or-later since 2026-12-15 (GPL-2.0-or-later before), as the runtime.
